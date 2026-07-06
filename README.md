@@ -115,17 +115,6 @@ in `src/config.py`.
 - **WISDM** — 4,575 samples, 6 activity classes, 29 participants, 20 Hz
   (accelerometer only).
 
-## Team & contributions
-
-| Contributor | Contribution |
-|---|---|
-| Sivasubramaniyan C | FC-CVAE implementation for data augmentation; AM-DLFC model for KU-HAR and UCI-HAR |
-| Swaminathan R | CBAM integration within the CNN architecture for spatial/channel-wise feature extraction |
-| Shanthosh V | Data preprocessing; AM-DLFC and CBAM implementation for WISDM |
-
-Supervised by Dr. Pasupathi T, Assistant Professor - III, School of Computing,
-SASTRA Deemed to be University.
-
 ## License
 
 This project is shared for academic and portfolio purposes. Feel free to
